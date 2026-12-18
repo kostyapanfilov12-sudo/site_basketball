@@ -7,6 +7,44 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/rules.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Скрипт для 3D-просмотра Spline -->
+    <script type="module" src="https://cdn.spline.design/@splinetool/viewer@2.0.180/build/spline-viewer.js"></script>
+    
+    <style>
+        .rules-hero__content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+        .rules-hero__text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .rules-hero__3d {
+            flex: 1;
+            min-width: 300px;
+            height: 450px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+        .rules-hero__3d spline-viewer {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        @media (max-width: 768px) {
+            .rules-hero__3d {
+                height: 350px;
+                order: -1;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -45,25 +83,31 @@
         </div>
     </div>
 
-    <!-- ===== HERO ===== -->
+    <!-- ===== HERO С 3D МЯЧОМ ===== -->
     <section class="rules-hero">
         <div class="container rules-hero__content">
-            <span class="rules-hero__tag">📘 Официальные правила FIBA</span>
-            <h1 class="rules-hero__title">Правила <span class="accent">баскетбола</span></h1>
-            <p class="rules-hero__subtitle">Полное руководство по правилам игры — от основ до тонкостей</p>
-            <div class="rules-hero__stats">
-                <div class="rules-hero__stat">
-                    <span class="rules-hero__stat-icon">👥</span>
-                    <span class="rules-hero__stat-text">5 на 5</span>
+            <div class="rules-hero__text">
+                <span class="rules-hero__tag">📘 Официальные правила FIBA</span>
+                <h1 class="rules-hero__title">Правила <span class="accent">баскетбола</span></h1>
+                <p class="rules-hero__subtitle">Полное руководство по правилам игры — от основ до тонкостей. Покрутите 3D-мяч справа, чтобы рассмотреть его со всех сторон!</p>
+                <div class="rules-hero__stats">
+                    <div class="rules-hero__stat">
+                        <span class="rules-hero__stat-icon">👥</span>
+                        <span class="rules-hero__stat-text">5 на 5</span>
+                    </div>
+                    <div class="rules-hero__stat">
+                        <span class="rules-hero__stat-icon">⏱️</span>
+                        <span class="rules-hero__stat-text">4 × 10 мин</span>
+                    </div>
+                    <div class="rules-hero__stat">
+                        <span class="rules-hero__stat-icon">🏀</span>
+                        <span class="rules-hero__stat-text">28 × 15 м</span>
+                    </div>
                 </div>
-                <div class="rules-hero__stat">
-                    <span class="rules-hero__stat-icon">⏱️</span>
-                    <span class="rules-hero__stat-text">4 × 10 мин</span>
-                </div>
-                <div class="rules-hero__stat">
-                    <span class="rules-hero__stat-icon">🏀</span>
-                    <span class="rules-hero__stat-text">28 × 15 м</span>
-                </div>
+            </div>
+            
+            <div class="rules-hero__3d">
+                <spline-viewer url="https://prod.spline.design/sKgA1miaP5a80thI/scene.splinecode"></spline-viewer>
             </div>
         </div>
     </section>
@@ -599,7 +643,7 @@
                     <div class="timing-cell">130 секунд</div>
                 </div>
                 <div class="timing-row">
-                    <div class="timing-cell">Большой перерыв ( halftime )</div>
+                    <div class="timing-cell">Большой перерыв (halftime)</div>
                     <div class="timing-cell">15 минут</div>
                     <div class="timing-cell">15 минут</div>
                 </div>
@@ -634,7 +678,7 @@
                 <div class="timing-info__card">
                     <div class="timing-info__icon">⏸️</div>
                     <h3>Остановки времени</h3>
-                    <p>Часы останавливаются при: фole, нарушении, выходе мяча за пределы, тайм-ауте, замене, последних 2 минутах матча после забитого мяча.</p>
+                    <p>Часы останавливаются при: фоле, нарушении, выходе мяча за пределы, тайм-ауте, замене, последних 2 минутах матча после забитого мяча.</p>
                 </div>
 
                 <div class="timing-info__card">
