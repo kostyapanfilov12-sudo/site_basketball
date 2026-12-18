@@ -1,0 +1,591 @@
+/* ===== ХЛЕБНЫЕ КРОШКИ ===== */
+.breadcrumbs {
+    padding: 100px 0 20px;
+    background: var(--bg-primary);
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.breadcrumbs a {
+    color: var(--text-secondary);
+    transition: var(--transition);
+}
+
+.breadcrumbs a:hover {
+    color: var(--accent);
+}
+
+.breadcrumbs span {
+    margin: 0 8px;
+    color: var(--text-muted);
+}
+
+.breadcrumbs__current {
+    color: var(--text-primary);
+}
+
+/* ===== HERO КОМАНДЫ ===== */
+.team-hero {
+    position: relative;
+    padding: 80px 0 100px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #552583 0%, #FDB927 100%);
+}
+
+.team-hero__bg {
+    position: absolute;
+    inset: 0;
+    background: url('../assets/images/team-bg.jpg') center/cover no-repeat;
+    opacity: 0.3;
+}
+
+.team-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10,10,15,0.6) 0%, rgba(10,10,15,0.95) 100%);
+}
+
+.team-hero__content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.team-hero__logo {
+    flex-shrink: 0;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    border: 3px solid rgba(253, 185, 39, 0.5);
+    padding: 20px;
+}
+
+.team-hero__logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.team-hero__info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.team-hero__conference {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(253, 185, 39, 0.2);
+    color: #FDB927;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.team-hero__title {
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.team-hero__motto {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+    font-style: italic;
+}
+
+.team-hero__stats {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.team-hero__stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.team-hero__stat-value {
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+}
+
+.team-hero__stat-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ===== О КОМАНДЕ ===== */
+.team-about {
+    padding: 60px 0;
+    background: var(--bg-secondary);
+}
+
+.team-about__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.team-about__card {
+    background: var(--bg-card);
+    padding: 28px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.team-about__card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+.team-about__icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.team-about__card h3 {
+    font-size: 14px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.team-about__card p {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.team-about__card span {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/* ===== СОСТАВ ===== */
+.team-roster {
+    padding: 100px 0;
+}
+
+.roster-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.roster-tab {
+    padding: 10px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: var(--transition);
+    font-family: inherit;
+}
+
+.roster-tab:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.roster-tab.active {
+    background: var(--gradient);
+    border-color: transparent;
+    color: #fff;
+}
+
+.roster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.roster-card {
+    position: relative;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.roster-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+}
+
+.roster-card__number {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--accent);
+    opacity: 0.9;
+    line-height: 1;
+    z-index: 2;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+.roster-card__image {
+    height: 280px;
+    overflow: hidden;
+    background: var(--bg-secondary);
+}
+
+.roster-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.roster-card:hover .roster-card__image img {
+    transform: scale(1.05);
+}
+
+.roster-card__body {
+    padding: 24px;
+}
+
+.roster-card__body h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.roster-card__pos {
+    display: block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.roster-card__stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.roster-card__stats div {
+    text-align: center;
+}
+
+.roster-card__stats span {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.roster-card__stats small {
+    display: block;
+    font-size: 11px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+.roster-card.hidden {
+    display: none;
+}
+
+/* ===== МАТЧИ ===== */
+.team-matches {
+    padding: 100px 0;
+    background: var(--bg-secondary);
+}
+
+.matches-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.match-item {
+    display: grid;
+    grid-template-columns: 80px 1fr 120px;
+    align-items: center;
+    gap: 20px;
+    background: var(--bg-card);
+    padding: 20px 24px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.match-item:hover {
+    border-color: var(--accent);
+    transform: translateX(4px);
+}
+
+.match-item--win {
+    border-left: 4px solid #22c55e;
+}
+
+.match-item--loss {
+    border-left: 4px solid #ef4444;
+}
+
+.match-item__date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.match-item__day {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.match-item__month {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.match-item__teams {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.match-item__team {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.match-item__team--away {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.match-item__team-name {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.match-item__team-score {
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--text-primary);
+}
+
+.match-item__vs {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 700;
+    padding: 0 12px;
+}
+
+.match-item__result {
+    text-align: right;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.match-item--win .match-item__result {
+    color: #22c55e;
+}
+
+.match-item--loss .match-item__result {
+    color: #ef4444;
+}
+
+/* ===== ДОСТИЖЕНИЯ ===== */
+.team-achievements {
+    padding: 100px 0;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.achievement-card {
+    background: var(--bg-card);
+    padding: 32px 24px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.achievement-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+.achievement-card__number {
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.achievement-card__title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.achievement-card p {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.championships-list {
+    background: var(--bg-card);
+    padding: 40px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+.championships-list h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.championships-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.championships-years span {
+    padding: 10px 18px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: var(--transition);
+}
+
+.championships-years span:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.championships-years__last {
+    background: var(--gradient) !important;
+    border-color: transparent !important;
+    color: #fff !important;
+}
+
+/* ===== CTA ===== */
+.team-cta {
+    padding: 80px 0;
+    background: var(--gradient);
+}
+
+.team-cta__inner {
+    text-align: center;
+}
+
+.team-cta__inner h2 {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.team-cta__inner p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.team-cta .btn--primary {
+    background: #0a0a0f;
+}
+
+.team-cta .btn--primary:hover {
+    background: #1a1a25;
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 768px) {
+    .team-hero__content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .team-hero__logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .team-hero__stats {
+        justify-content: center;
+    }
+
+    .match-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .match-item__teams {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .match-item__team--away {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .match-item__result {
+        text-align: center;
+    }
+
+    .championships-list {
+        padding: 24px;
+    }
+}

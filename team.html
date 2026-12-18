@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лос-Анджелес Лейкерс — HoopsZone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/team.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__icon">🏀</span>
+                <span class="logo__text">Hoops<span class="logo__accent">Zone</span></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="index.html#news" class="nav__link">Новости</a></li>
+                    <li><a href="index.html#history" class="nav__link">История</a></li>
+                    <li><a href="index.html#legends" class="nav__link">Легенды</a></li>
+                    <li><a href="index.html#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== ХЛЕБНЫЕ КРОШКИ ===== -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <a href="#">Команды</a>
+            <span>/</span>
+            <span class="breadcrumbs__current">Лос-Анджелес Лейкерс</span>
+        </div>
+    </div>
+
+    <!-- ===== HERO КОМАНДЫ ===== -->
+    <section class="team-hero">
+        <div class="team-hero__bg"></div>
+        <div class="team-hero__overlay"></div>
+        <div class="container team-hero__content">
+            <div class="team-hero__logo">
+                <img src="assets/images/team-logo.png" alt="Лейкерс">
+            </div>
+            <div class="team-hero__info">
+                <span class="team-hero__conference">Западная конференция · Тихоокеанский дивизион</span>
+                <h1 class="team-hero__title">Лос-Анджелес <span class="accent">Лейкерс</span></h1>
+                <p class="team-hero__motto">«Showtime» — зрелищный баскетбол с 1947 года</p>
+                <div class="team-hero__stats">
+                    <div class="team-hero__stat">
+                        <span class="team-hero__stat-value">24-18</span>
+                        <span class="team-hero__stat-label">Сезон 2026/27</span>
+                    </div>
+                    <div class="team-hero__stat">
+                        <span class="team-hero__stat-value">#4</span>
+                        <span class="team-hero__stat-label">На Западе</span>
+                    </div>
+                    <div class="team-hero__stat">
+                        <span class="team-hero__stat-value">17</span>
+                        <span class="team-hero__stat-label">Титулов NBA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== О КОМАНДЕ ===== -->
+    <section class="team-about">
+        <div class="container">
+            <div class="team-about__grid">
+                <div class="team-about__card">
+                    <div class="team-about__icon">🏟️</div>
+                    <h3>Арена</h3>
+                    <p>Crypto.com Arena</p>
+                    <span>Лос-Анджелес, Калифорния</span>
+                </div>
+                <div class="team-about__card">
+                    <div class="team-about__icon">📅</div>
+                    <h3>Основан</h3>
+                    <p>1947 год</p>
+                    <span>Миннеаполис → ЛА с 1960</span>
+                </div>
+                <div class="team-about__card">
+                    <div class="team-about__icon">👔</div>
+                    <h3>Главный тренер</h3>
+                    <p>Дарвин Хэм</p>
+                    <span>2-й сезон в клубе</span>
+                </div>
+                <div class="team-about__card">
+                    <div class="team-about__icon">👑</div>
+                    <h3>Владелец</h3>
+                    <p>Джин Басс</p>
+                    <span>С 2017 года</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== СОСТАВ КОМАНДЫ ===== -->
+    <section class="team-roster">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-header__tag">Ростер</span>
+                <h2 class="section-header__title">Состав команды</h2>
+                <p class="section-header__text">Игроки основного состава на сезон 2026/27</p>
+            </div>
+
+            <div class="roster-tabs">
+                <button class="roster-tab active" data-position="all">Все</button>
+                <button class="roster-tab" data-position="guard">Защитники</button>
+                <button class="roster-tab" data-position="forward">Форварды</button>
+                <button class="roster-tab" data-position="center">Центровые</button>
+            </div>
+
+            <div class="roster-grid">
+                <div class="roster-card" data-position="forward">
+                    <div class="roster-card__number">23</div>
+                    <div class="roster-card__image">
+                        <img src="assets/images/player1.jpg" alt="Леброн Джеймс">
+                    </div>
+                    <div class="roster-card__body">
+                        <h3>Леброн Джеймс</h3>
+                        <span class="roster-card__pos">Лёгкий форвард</span>
+                        <div class="roster-card__stats">
+                            <div><span>25.4</span><small>очк</small></div>
+                            <div><span>7.8</span><small>подб</small></div>
+                            <div><span>8.1</span><small>пас</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roster-card" data-position="guard">
+                    <div class="roster-card__number">1</div>
+                    <div class="roster-card__image">
+                        <img src="assets/images/player2.jpg" alt="Д'Анджело Расселл">
+                    </div>
+                    <div class="roster-card__body">
+                        <h3>Д'Анджело Расселл</h3>
+                        <span class="roster-card__pos">Разыгрывающий</span>
+                        <div class="roster-card__stats">
+                            <div><span>18.2</span><small>очк</small></div>
+                            <div><span>3.1</span><small>подб</small></div>
+                            <div><span>6.4</span><small>пас</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roster-card" data-position="forward">
+                    <div class="roster-card__number">28</div>
+                    <div class="roster-card__image">
+                        <img src="assets/images/player3.jpg" alt="Руи Хатимура">
+                    </div>
+                    <div class="roster-card__body">
+                        <h3>Руи Хатимура</h3>
+                        <span class="roster-card__pos">Тяжёлый форвард</span>
+                        <div class="roster-card__stats">
+                            <div><span>13.6</span><small>очк</small></div>
+                            <div><span>5.2</span><small>подб</small></div>
+                            <div><span>1.4</span><small>пас</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roster-card" data-position="center">
+                    <div class="roster-card__number">3</div>
+                    <div class="roster-card__image">
+                        <img src="assets/images/player4.jpg" alt="Энтони Дэвис">
+                    </div>
+                    <div class="roster-card__body">
+                        <h3>Энтони Дэвис</h3>
+                        <span class="roster-card__pos">Центровой</span>
+                        <div class="roster-card__stats">
+                            <div><span>26.1</span><small>очк</small></div>
+                            <div><span>12.3</span><small>подб</small></div>
+                            <div><span>2.8</span><small>блок</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roster-card" data-position="guard">
+                    <div class="roster-card__number">5</div>
+                    <div class="roster-card__image">
+                        <img src="assets/images/player5.jpg" alt="Остин Ривз">
+                    </div>
+                    <div class="roster-card__body">
+                        <h3>Остин Ривз</h3>
+                        <span class="roster-card__pos">Атакующий защитник</span>
+                        <div class="roster-card__stats">
+                            <div><span>15.7</span><small>очк</small></div>
+                            <div><span>4.2</span><small>подб</small></div>
+                            <div><span>5.1</span><small>пас</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roster-card" data-position="center">
+                    <div class="roster-card__number">15</div>
+                    <div class="roster-card__image">
+                        <img src="assets/images/player6.jpg" alt="Джаксон Хейс">
+                    </div>
+                    <div class="roster-card__body">
+                        <h3>Джаксон Хейс</h3>
+                        <span class="roster-card__pos">Центровой</span>
+                        <div class="roster-card__stats">
+                            <div><span>7.4</span><small>очк</small></div>
+                            <div><span>4.8</span><small>подб</small></div>
+                            <div><span>1.2</span><small>блок</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОСЛЕДНИЕ МАТЧИ ===== -->
+    <section class="team-matches">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-header__tag">Календарь</span>
+                <h2 class="section-header__title">Последние матчи</h2>
+                <p class="section-header__text">Результаты 5 последних игр команды</p>
+            </div>
+
+            <div class="matches-list">
+                <div class="match-item match-item--win">
+                    <div class="match-item__date">
+                        <span class="match-item__day">28</span>
+                        <span class="match-item__month">Окт</span>
+                    </div>
+                    <div class="match-item__teams">
+                        <div class="match-item__team match-item__team--home">
+                            <span class="match-item__team-name">Лейкерс</span>
+                            <span class="match-item__team-score">118</span>
+                        </div>
+                        <div class="match-item__vs">VS</div>
+                        <div class="match-item__team match-item__team--away">
+                            <span class="match-item__team-score">112</span>
+                            <span class="match-item__team-name">Селтикс</span>
+                        </div>
+                    </div>
+                    <div class="match-item__result">Победа</div>
+                </div>
+
+                <div class="match-item match-item--win">
+                    <div class="match-item__date">
+                        <span class="match-item__day">25</span>
+                        <span class="match-item__month">Окт</span>
+                    </div>
+                    <div class="match-item__teams">
+                        <div class="match-item__team match-item__team--home">
+                            <span class="match-item__team-name">Лейкерс</span>
+                            <span class="match-item__team-score">105</span>
+                        </div>
+                        <div class="match-item__vs">VS</div>
+                        <div class="match-item__team match-item__team--away">
+                            <span class="match-item__team-score">98</span>
+                            <span class="match-item__team-name">Санз</span>
+                        </div>
+                    </div>
+                    <div class="match-item__result">Победа</div>
+                </div>
+
+                <div class="match-item match-item--loss">
+                    <div class="match-item__date">
+                        <span class="match-item__day">22</span>
+                        <span class="match-item__month">Окт</span>
+                    </div>
+                    <div class="match-item__teams">
+                        <div class="match-item__team match-item__team--home">
+                            <span class="match-item__team-name">Наггетс</span>
+                            <span class="match-item__team-score">114</span>
+                        </div>
+                        <div class="match-item__vs">VS</div>
+                        <div class="match-item__team match-item__team--away">
+                            <span class="match-item__team-score">107</span>
+                            <span class="match-item__team-name">Лейкерс</span>
+                        </div>
+                    </div>
+                    <div class="match-item__result">Поражение</div>
+                </div>
+
+                <div class="match-item match-item--win">
+                    <div class="match-item__date">
+                        <span class="match-item__day">20</span>
+                        <span class="match-item__month">Окт</span>
+                    </div>
+                    <div class="match-item__teams">
+                        <div class="match-item__team match-item__team--home">
+                            <span class="match-item__team-name">Лейкерс</span>
+                            <span class="match-item__team-score">122</span>
+                        </div>
+                        <div class="match-item__vs">VS</div>
+                        <div class="match-item__team match-item__team--away">
+                            <span class="match-item__team-score">109</span>
+                            <span class="match-item__team-name">Кингз</span>
+                        </div>
+                    </div>
+                    <div class="match-item__result">Победа</div>
+                </div>
+
+                <div class="match-item match-item--loss">
+                    <div class="match-item__date">
+                        <span class="match-item__day">18</span>
+                        <span class="match-item__month">Окт</span>
+                    </div>
+                    <div class="match-item__teams">
+                        <div class="match-item__team match-item__team--home">
+                            <span class="match-item__team-name">Уорриорз</span>
+                            <span class="match-item__team-score">120</span>
+                        </div>
+                        <div class="match-item__vs">VS</div>
+                        <div class="match-item__team match-item__team--away">
+                            <span class="match-item__team-score">115</span>
+                            <span class="match-item__team-name">Лейкерс</span>
+                        </div>
+                    </div>
+                    <div class="match-item__result">Поражение</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ДОСТИЖЕНИЯ ===== -->
+    <section class="team-achievements">
+        <div class="container">
+            <div class="section-header section-header--light">
+                <span class="section-header__tag">Зал славы</span>
+                <h2 class="section-header__title">Достижения клуба</h2>
+                <p class="section-header__text">Одна из самых титулованных команд в истории спорта</p>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-card__number">17</div>
+                    <div class="achievement-card__title">Чемпионств NBA</div>
+                    <p>Последний титул — 2020 год в «пузыре» Орландо</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-card__number">32</div>
+                    <div class="achievement-card__title">Финала NBA</div>
+                    <p>Рекорд лиги по количеству выходов в финал</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-card__number">24</div>
+                    <div class="achievement-card__title">Титула конференции</div>
+                    <p>Доминирование в Западной конференции</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-card__number">11</div>
+                    <div class="achievement-card__title">Зал славы</div>
+                    <p>Игроков и тренеров в Basketball Hall of Fame</p>
+                </div>
+            </div>
+
+            <div class="championships-list">
+                <h3>Годы чемпионств</h3>
+                <div class="championships-years">
+                    <span>1949</span><span>1950</span><span>1952</span><span>1953</span>
+                    <span>1954</span><span>1972</span><span>1980</span><span>1982</span>
+                    <span>1985</span><span>1987</span><span>1988</span><span>2000</span>
+                    <span>2001</span><span>2002</span><span>2009</span><span>2010</span>
+                    <span class="championships-years__last">2020</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="team-cta">
+        <div class="container team-cta__inner">
+            <h2>Следи за Лейкерс в этом сезоне</h2>
+            <p>Подпишись на обновления и не пропусти ни одного матча</p>
+            <a href="index.html#contact" class="btn btn--primary">Подписаться на новости</a>
+        </div>
+    </section>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer" id="contact">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🏀</span>
+                    <span class="logo__text">Hoops<span class="logo__accent">Zone</span></span>
+                </a>
+                <p class="footer__about">Всё о баскетболе: новости, история, аналитика и легенды игры.</p>
+            </div>
+
+            <div class="footer__col">
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="index.html#news">Новости</a></li>
+                    <li><a href="index.html#history">История</a></li>
+                    <li><a href="index.html#legends">Легенды</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📧 info@hoopszone.ru</li>
+                    <li>📱 +7 (999) 123-45-67</li>
+                    <li>📍 Москва, Россия</li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Соцсети</h4>
+                <div class="socials">
+                    <a href="#" class="socials__link">TG</a>
+                    <a href="#" class="socials__link">VK</a>
+                    <a href="#" class="socials__link">YT</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© 2026 HoopsZone. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/team.js"></script>
+</body>
+</html>

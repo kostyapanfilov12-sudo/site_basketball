@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила баскетбола — HoopsZone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rules.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__icon">🏀</span>
+                <span class="logo__text">Hoops<span class="logo__accent">Zone</span></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="index.html#news" class="nav__link">Новости</a></li>
+                    <li><a href="index.html#history" class="nav__link">История</a></li>
+                    <li><a href="index.html#legends" class="nav__link">Легенды</a></li>
+                    <li><a href="team.html" class="nav__link">Команды</a></li>
+                    <li><a href="rules.html" class="nav__link active">Правила</a></li>
+                    <li><a href="index.html#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== ХЛЕБНЫЕ КРОШКИ ===== -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <span class="breadcrumbs__current">Правила баскетбола</span>
+        </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="rules-hero">
+        <div class="container rules-hero__content">
+            <span class="rules-hero__tag">📘 Официальные правила FIBA</span>
+            <h1 class="rules-hero__title">Правила <span class="accent">баскетбола</span></h1>
+            <p class="rules-hero__subtitle">Полное руководство по правилам игры — от основ до тонкостей</p>
+            <div class="rules-hero__stats">
+                <div class="rules-hero__stat">
+                    <span class="rules-hero__stat-icon">👥</span>
+                    <span class="rules-hero__stat-text">5 на 5</span>
+                </div>
+                <div class="rules-hero__stat">
+                    <span class="rules-hero__stat-icon">⏱️</span>
+                    <span class="rules-hero__stat-text">4 × 10 мин</span>
+                </div>
+                <div class="rules-hero__stat">
+                    <span class="rules-hero__stat-icon">🏀</span>
+                    <span class="rules-hero__stat-text">28 × 15 м</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== НАВИГАЦИЯ ПО РАЗДЕЛАМ ===== -->
+    <nav class="rules-nav">
+        <div class="container">
+            <ul class="rules-nav__list">
+                <li><a href="#basics" class="rules-nav__link">Основы</a></li>
+                <li><a href="#court" class="rules-nav__link">Площадка</a></li>
+                <li><a href="#positions" class="rules-nav__link">Позиции</a></li>
+                <li><a href="#scoring" class="rules-nav__link">Очки</a></li>
+                <li><a href="#violations" class="rules-nav__link">Нарушения</a></li>
+                <li><a href="#fouls" class="rules-nav__link">Фолы</a></li>
+                <li><a href="#timing" class="rules-nav__link">Время</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== ОСНОВЫ ИГРЫ ===== -->
+    <section class="rules-section" id="basics">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">01</span>
+                <h2 class="rules-section__title">Основы игры</h2>
+            </div>
+
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-card__icon">🎯</div>
+                    <h3>Цель игры</h3>
+                    <p>Забросить мяч в корзину соперника и помешать другой команде сделать то же самое. Побеждает команда с большим количеством очков.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-card__icon">👥</div>
+                    <h3>Состав команд</h3>
+                    <p>На площадке одновременно находятся по 5 игроков от каждой команды. Всего в заявке может быть до 12 игроков.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-card__icon">⏱️</div>
+                    <h3>Продолжительность</h3>
+                    <p>Матч состоит из 4 четвертей по 10 минут (FIBA) или 12 минут (NBA). При равном счёте назначается овертайм — 5 минут.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-card__icon">🔄</div>
+                    <h3>Замены</h3>
+                    <p>Замены не ограничены по количеству. Игрок может покинуть площадку и вернуться обратно в любой момент.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-card__icon">🏀</div>
+                    <h3>Владение мячом</h3>
+                    <p>Мяч можно передавать, бросать, катить или вести (дриблинг). Нельзя бежать с мячом без ведения или наносить удары кулаком.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-card__icon">🔄</div>
+                    <h3>Начало игры</h3>
+                    <p>Матч начинается с розыгрыша спорного мяча в центральном круге. После каждого забитого мяча игра продолжается вбрасыванием.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПЛОЩАДКА ===== -->
+    <section class="rules-section rules-section--alt" id="court">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">02</span>
+                <h2 class="rules-section__title">Площадка и оборудование</h2>
+            </div>
+
+            <div class="court-layout">
+                <div class="court-layout__info">
+                    <div class="court-spec">
+                        <span class="court-spec__label">Длина</span>
+                        <span class="court-spec__value">28 метров</span>
+                    </div>
+                    <div class="court-spec">
+                        <span class="court-spec__label">Ширина</span>
+                        <span class="court-spec__value">15 метров</span>
+                    </div>
+                    <div class="court-spec">
+                        <span class="court-spec__label">Высота кольца</span>
+                        <span class="court-spec__value">3.05 метра</span>
+                    </div>
+                    <div class="court-spec">
+                        <span class="court-spec__label">Диаметр кольца</span>
+                        <span class="court-spec__value">45 см</span>
+                    </div>
+                    <div class="court-spec">
+                        <span class="court-spec__label">Линия 3 очков</span>
+                        <span class="court-spec__value">6.75 метра</span>
+                    </div>
+                    <div class="court-spec">
+                        <span class="court-spec__label">Штрафная линия</span>
+                        <span class="court-spec__value">4.6 метра</span>
+                    </div>
+                </div>
+
+                <div class="court-layout__diagram">
+                    <div class="court-diagram">
+                        <div class="court-diagram__half">
+                            <div class="court-diagram__three-point"></div>
+                            <div class="court-diagram__key"></div>
+                            <div class="court-diagram__hoop"></div>
+                            <div class="court-diagram__center"></div>
+                        </div>
+                        <div class="court-diagram__half">
+                            <div class="court-diagram__three-point"></div>
+                            <div class="court-diagram__key"></div>
+                            <div class="court-diagram__hoop"></div>
+                        </div>
+                    </div>
+                    <p class="court-diagram__caption">Схема баскетбольной площадки (вид сверху)</p>
+                </div>
+            </div>
+
+            <div class="equipment-grid">
+                <div class="equipment-card">
+                    <div class="equipment-card__icon">🏀</div>
+                    <h3>Мяч</h3>
+                    <ul>
+                        <li>Окружность: 749-780 мм</li>
+                        <li>Вес: 567-650 г</li>
+                        <li>Давление: 0.56-0.65 атм</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-card__icon">🎯</div>
+                    <h3>Кольцо и щит</h3>
+                    <ul>
+                        <li>Кольцо: сталь, Ø 45 см</li>
+                        <li>Щит: 1.80 × 1.05 м</li>
+                        <li>Высота: 3.05 м от пола</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-card__icon">⏱️</div>
+                    <h3>Таймер и табло</h3>
+                    <ul>
+                        <li>Игровое время</li>
+                        <li>24 секунды на атаку</li>
+                        <li>Счёт и фолы</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОЗИЦИИ ИГРОКОВ ===== -->
+    <section class="rules-section" id="positions">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">03</span>
+                <h2 class="rules-section__title">Позиции игроков</h2>
+            </div>
+
+            <div class="positions-tabs">
+                <button class="position-tab active" data-position="pg">Разыгрывающий</button>
+                <button class="position-tab" data-position="sg">Атакующий защитник</button>
+                <button class="position-tab" data-position="sf">Лёгкий форвард</button>
+                <button class="position-tab" data-position="pf">Тяжёлый форвард</button>
+                <button class="position-tab" data-position="c">Центровой</button>
+            </div>
+
+            <div class="position-content">
+                <div class="position-info" data-position="pg">
+                    <div class="position-info__header">
+                        <div class="position-info__number">1</div>
+                        <div>
+                            <h3>Разыгрывающий защитник (Point Guard)</h3>
+                            <span class="position-info__nickname">«Плеймейкер»</span>
+                        </div>
+                    </div>
+                    <p class="position-info__description">Главный организатор атаки команды. Отвечает за контроль мяча, распределение передач и управление темпом игры. Обычно самый низкий игрок в команде, но с отличной скоростью и видением площадки.</p>
+                    <div class="position-info__traits">
+                        <span class="trait">Скорость</span>
+                        <span class="trait">Дриблинг</span>
+                        <span class="trait">Передачи</span>
+                        <span class="trait">Лидерство</span>
+                    </div>
+                    <div class="position-info__example">
+                        <strong>Пример:</strong> Крис Пол, Стефен Карри, Лука Дончич
+                    </div>
+                </div>
+
+                <div class="position-info hidden" data-position="sg">
+                    <div class="position-info__header">
+                        <div class="position-info__number">2</div>
+                        <div>
+                            <h3>Атакующий защитник (Shooting Guard)</h3>
+                            <span class="position-info__nickname">«Скоринг-гвард»</span>
+                        </div>
+                    </div>
+                    <p class="position-info__description">Основной бомбардир команды. Специализируется на бросках со средней и дальней дистанции, а также на проникновениях под кольцо. Должен хорошо двигаться без мяча и создавать моменты для броска.</p>
+                    <div class="position-info__traits">
+                        <span class="trait">Бросок</span>
+                        <span class="trait">Скорость</span>
+                        <span class="trait">Атлетизм</span>
+                        <span class="trait">Защита</span>
+                    </div>
+                    <div class="position-info__example">
+                        <strong>Пример:</strong> Майкл Джордан, Коби Брайант, Джеймс Харден
+                    </div>
+                </div>
+
+                <div class="position-info hidden" data-position="sf">
+                    <div class="position-info__header">
+                        <div class="position-info__number">3</div>
+                        <div>
+                            <h3>Лёгкий форвард (Small Forward)</h3>
+                            <span class="position-info__nickname">«Универсал»</span>
+                        </div>
+                    </div>
+                    <p class="position-info__description">Самая универсальная позиция. Должен уметь играть как на периметре, так и под кольцом. Сочетает скорость защитника с силой форварда. Часто является вторым или третьим бомбардиром команды.</p>
+                    <div class="position-info__traits">
+                        <span class="trait">Универсальность</span>
+                        <span class="trait">Атлетизм</span>
+                        <span class="trait">Бросок</span>
+                        <span class="trait">Защита</span>
+                    </div>
+                    <div class="position-info__example">
+                        <strong>Пример:</strong> Леброн Джеймс, Кевин Дюрант, Ларри Бёрд
+                    </div>
+                </div>
+
+                <div class="position-info hidden" data-position="pf">
+                    <div class="position-info__header">
+                        <div class="position-info__number">4</div>
+                        <div>
+                            <h3>Тяжёлый форвард (Power Forward)</h3>
+                            <span class="position-info__nickname">«Большой»</span>
+                        </div>
+                    </div>
+                    <p class="position-info__description">Играет вблизи кольца, отвечает за подбор и защиту. В современном баскетболе многие тяжёлые форварды развили бросок и могут играть на периметре. Должен быть физически сильным и выносливым.</p>
+                    <div class="position-info__traits">
+                        <span class="trait">Сила</span>
+                        <span class="trait">Подбор</span>
+                        <span class="trait">Бросок</span>
+                        <span class="trait">Защита</span>
+                    </div>
+                    <div class="position-info__example">
+                        <strong>Пример:</strong> Тим Данкан, Кевин Гарнетт, Яннис Адетокумбо
+                    </div>
+                </div>
+
+                <div class="position-info hidden" data-position="c">
+                    <div class="position-info__header">
+                        <div class="position-info__number">5</div>
+                        <div>
+                            <h3>Центровой (Center)</h3>
+                            <span class="position-info__nickname">«Центр»</span>
+                        </div>
+                    </div>
+                    <p class="position-info__description">Самый высокий игрок команды. Играет под кольцом, отвечает за защиту кольца, подбор и блок-шоты. В нападении часто является завершающей точкой атаки. Должен обладать хорошей координацией для своего роста.</p>
+                    <div class="position-info__traits">
+                        <span class="trait">Рост</span>
+                        <span class="trait">Сила</span>
+                        <span class="trait">Блок-шоты</span>
+                        <span class="trait">Подбор</span>
+                    </div>
+                    <div class="position-info__example">
+                        <strong>Пример:</strong> Шакил О'Нил, Хаким Оладжьювон, Никола Йокич
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== СИСТЕМА ОЧКОВ ===== -->
+    <section class="rules-section rules-section--alt" id="scoring">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">04</span>
+                <h2 class="rules-section__title">Система очков</h2>
+            </div>
+
+            <div class="scoring-grid">
+                <div class="scoring-card scoring-card--three">
+                    <div class="scoring-card__points">3</div>
+                    <div class="scoring-card__title">Трёхочковый бросок</div>
+                    <p>Бросок из-за дуги (6.75 м в FIBA, 7.24 м в NBA). Мяч должен быть выпущен до наступания на линию.</p>
+                    <div class="scoring-card__example">
+                        <strong>Пример:</strong> Стефен Карри — рекордсмен по трёхочковым
+                    </div>
+                </div>
+
+                <div class="scoring-card scoring-card--two">
+                    <div class="scoring-card__points">2</div>
+                    <div class="scoring-card__title">Двухочковый бросок</div>
+                    <p>Любой бросок изнутри трёхочковой линии, включая среднюю дистанцию и броски под кольцом.</p>
+                    <div class="scoring-card__example">
+                        <strong>Пример:</strong> Леброн Джеймс — мастер бросков в проходе
+                    </div>
+                </div>
+
+                <div class="scoring-card scoring-card--one">
+                    <div class="scoring-card__points">1</div>
+                    <div class="scoring-card__title">Штрафной бросок</div>
+                    <p>Назначается после фола. Игрок бросает с линии штрафного (4.6 м) без сопротивления защиты.</p>
+                    <div class="scoring-card__example">
+                        <strong>Пример:</strong> Стеф Карри — 91% реализации штрафных
+                    </div>
+                </div>
+            </div>
+
+            <div class="scoring-note">
+                <div class="scoring-note__icon">💡</div>
+                <div class="scoring-note__text">
+                    <strong>Интересный факт:</strong> Трёхочковая линия была введена в NBA только в 1979 году. До этого все броски стоили одинаково — 2 очка.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== НАРУШЕНИЯ ===== -->
+    <section class="rules-section" id="violations">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">05</span>
+                <h2 class="rules-section__title">Нарушения правил</h2>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Пробежка (Traveling)</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Игрок делает более двух шагов без ведения мяча. После остановки с мячом можно сделать только два шага перед броском или передачей.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Двойное ведение (Double Dribble)</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Игрок возобновляет ведение после остановки или ведёт мяч обеими руками одновременно. Также запрещено подбрасывать мяч и ловить его снова.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Нарушение 3 секунд</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Игрок атакующей команды не может находиться в зоне ограничения (под кольцом) более 3 секунд подряд, пока его команда владеет мячом.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Нарушение 5 секунд</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Игрок должен сделать вбрасывание, штрафной бросок или начать ведение в течение 5 секунд после получения мяча.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Нарушение 8 секунд</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Команда должна перевести мяч из своей задней площадки в переднюю (через центральную линию) в течение 8 секунд.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Нарушение 24 секунд</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Команда должна совершить бросок по кольцу в течение 24 секунд владения мячом. Мяч должен коснуться кольца.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Аут (Out of Bounds)</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Мяч выходит за пределы площадки или игрок с мячом наступает на линию. Последний, кто коснулся мяча, теряет владение.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Вбрасывание соперника
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span class="accordion-header__title">Прыжок с мячом (Jump Ball Violation)</span>
+                        <span class="accordion-header__icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Игрок прыгает с мячом в руках и приземляется, не успев сделать бросок или передачу. Также запрещено ловить свой же бросок, если мяч не коснулся кольца или другого игрока.</p>
+                        <div class="accordion-content__penalty">
+                            <strong>Наказание:</strong> Переход мяча к сопернику
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФОЛЫ ===== -->
+    <section class="rules-section rules-section--alt" id="fouls">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">06</span>
+                <h2 class="rules-section__title">Фолы</h2>
+            </div>
+
+            <div class="fouls-grid">
+                <div class="foul-card">
+                    <div class="foul-card__type">Персональный фол</div>
+                    <h3>Personal Foul</h3>
+                    <p>Незаконный физический контакт с соперником: толчки, захваты, удары, блокировка пути.</p>
+                    <div class="foul-card__consequence">
+                        <strong>Последствие:</strong> 2 штрафных или вбрасывание
+                    </div>
+                </div>
+
+                <div class="foul-card">
+                    <div class="foul-card__type">Технический фол</div>
+                    <h3>Technical Foul</h3>
+                    <p>Неспортивное поведение: грубость к судьям, задержка игры, нарушение экипировки.</p>
+                    <div class="foul-card__consequence">
+                        <strong>Последствие:</strong> 1 штрафной + владение
+                    </div>
+                </div>
+
+                <div class="foul-card">
+                    <div class="foul-card__type">Неспортивный фол</div>
+                    <h3>Unsportsmanlike Foul</h3>
+                    <p>Чрезмерно жёсткий контакт или фол против игрока, идущего в быстрый отрыв.</p>
+                    <div class="foul-card__consequence">
+                        <strong>Последствие:</strong> 2 штрафных + владение
+                    </div>
+                </div>
+
+                <div class="foul-card">
+                    <div class="foul-card__type">Дисквалифицирующий фол</div>
+                    <h3>Disqualifying Foul</h3>
+                    <p>Грубое неспортивное поведение: драка, оскорбления, намеренная травма соперника.</p>
+                    <div class="foul-card__consequence">
+                        <strong>Последствие:</strong> Удаление до конца матча
+                    </div>
+                </div>
+
+                <div class="foul-card">
+                    <div class="foul-card__type">Фол в нападении</div>
+                    <h3>Offensive Foul</h3>
+                    <p>Незаконный контакт со стороны игрока атакующей команды: толчок защитника, постановка незаконного заслона.</p>
+                    <div class="foul-card__consequence">
+                        <strong>Последствие:</strong> Потеря мяча
+                    </div>
+                </div>
+
+                <div class="foul-card">
+                    <div class="foul-card__type">Командный фол</div>
+                    <h3>Team Foul</h3>
+                    <p>После 4 командных фолов в четверти (FIBA) каждый следующий фол наказывается 2 штрафными.</p>
+                    <div class="foul-card__consequence">
+                        <strong>Последствие:</strong> Бонус — штрафные броски
+                    </div>
+                </div>
+            </div>
+
+            <div class="fouls-note">
+                <div class="fouls-note__icon">⚠️</div>
+                <div class="fouls-note__text">
+                    <strong>Важно:</strong> Игрок, получивший 5 персональных фолов (FIBA) или 6 фолов (NBA), удаляется из игры до конца матча.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ТАЙМИНГ ===== -->
+    <section class="rules-section" id="timing">
+        <div class="container">
+            <div class="rules-section__header">
+                <span class="rules-section__number">07</span>
+                <h2 class="rules-section__title">Тайминг и перерывы</h2>
+            </div>
+
+            <div class="timing-table">
+                <div class="timing-row timing-row--header">
+                    <div class="timing-cell">Событие</div>
+                    <div class="timing-cell">FIBA</div>
+                    <div class="timing-cell">NBA</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Длительность четверти</div>
+                    <div class="timing-cell">10 минут</div>
+                    <div class="timing-cell">12 минут</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Перерыв между четвертями</div>
+                    <div class="timing-cell">2 минуты</div>
+                    <div class="timing-cell">130 секунд</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Большой перерыв ( halftime )</div>
+                    <div class="timing-cell">15 минут</div>
+                    <div class="timing-cell">15 минут</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Овертайм</div>
+                    <div class="timing-cell">5 минут</div>
+                    <div class="timing-cell">5 минут</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Тайм-аут на команду</div>
+                    <div class="timing-cell">2 в 1-й половине, 3 во 2-й</div>
+                    <div class="timing-cell">7 за игру</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Длительность тайм-аута</div>
+                    <div class="timing-cell">60 секунд</div>
+                    <div class="timing-cell">75 или 20 секунд</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Время на атаку</div>
+                    <div class="timing-cell">24 секунды</div>
+                    <div class="timing-cell">24 секунды</div>
+                </div>
+                <div class="timing-row">
+                    <div class="timing-cell">Время на возврат мяча</div>
+                    <div class="timing-cell">8 секунд</div>
+                    <div class="timing-cell">8 секунд</div>
+                </div>
+            </div>
+
+            <div class="timing-info">
+                <div class="timing-info__card">
+                    <div class="timing-info__icon">⏸️</div>
+                    <h3>Остановки времени</h3>
+                    <p>Часы останавливаются при: фole, нарушении, выходе мяча за пределы, тайм-ауте, замене, последних 2 минутах матча после забитого мяча.</p>
+                </div>
+
+                <div class="timing-info__card">
+                    <div class="timing-info__icon">🔄</div>
+                    <h3>Овертайм</h3>
+                    <p>Если счёт равный после основного времени, назначается дополнительный период в 5 минут. Овертаймы повторяются до определения победителя.</p>
+                </div>
+
+                <div class="timing-info__card">
+                    <div class="timing-info__icon">⏱️</div>
+                    <h3>Последние 2 минуты</h3>
+                    <p>В FIBA: в последние 2 минуты 4-й четверти и овертайма время останавливается после каждого забитого мяча.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="rules-cta">
+        <div class="container rules-cta__inner">
+            <h2>Теперь ты знаешь правила!</h2>
+            <p>Следи за матчами и применяй знания на практике</p>
+            <div class="rules-cta__buttons">
+                <a href="index.html#news" class="btn btn--primary">Читать новости</a>
+                <a href="team.html" class="btn btn--outline">Смотреть команды</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer" id="contact">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🏀</span>
+                    <span class="logo__text">Hoops<span class="logo__accent">Zone</span></span>
+                </a>
+                <p class="footer__about">Всё о баскетболе: новости, история, аналитика и легенды игры.</p>
+            </div>
+
+            <div class="footer__col">
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="index.html#news">Новости</a></li>
+                    <li><a href="index.html#history">История</a></li>
+                    <li><a href="index.html#legends">Легенды</a></li>
+                    <li><a href="team.html">Команды</a></li>
+                    <li><a href="rules.html">Правила</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📧 info@hoopszone.ru</li>
+                    <li>📱 +7 (999) 123-45-67</li>
+                    <li>📍 Москва, Россия</li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Соцсети</h4>
+                <div class="socials">
+                    <a href="#" class="socials__link">TG</a>
+                    <a href="#" class="socials__link">VK</a>
+                    <a href="#" class="socials__link">YT</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© 2026 HoopsZone. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/rules.js"></script>
+</body>
+</html>
